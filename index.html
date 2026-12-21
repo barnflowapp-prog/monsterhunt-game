@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f8ee">
+    <meta name="description" content="Raad monsters aan de hand van hun silhouet en ontdek leuke weetjes!">
+    <title>Monster Hunt — Vul je Monsterdex!</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a id="brand-home" class="brand" href="#" aria-label="Monster Hunt start">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>MONSTER HUNT</span>
+        </a>
+        <div class="topbar-note"><span class="sparkle" aria-hidden="true">✦</span> Kijk goed. Leer iets. Vang ze allemaal!</div>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> JOUW GROTE ONTDEKKINGSTOCHT</p>
+            <h1 id="page-title">Wie verstopt<br>zich daar<span class="title-dot">?</span></h1>
+            <p class="hero-description">Bestudeer het silhouet, raad het monster en ontdek een leuk weetje!</p>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <span class="orbit orbit-one"></span>
+            <span class="orbit orbit-two"></span>
+            <span class="hero-star star-one">✦</span>
+            <span class="hero-star star-two">✧</span>
+            <span class="hero-monster">?</span>
+            <span class="hero-spark">✦</span>
+          </div>
+        </section>
+
+        <section class="game-layout" aria-label="Monsterjacht">
+          <div class="game-column">
+            <article class="hunt-card" aria-labelledby="hunt-title">
+              <div class="card-heading">
+                <div>
+                  <p class="eyebrow card-eyebrow">MONSTERJACHT <span aria-hidden="true">✦</span></p>
+                  <h2 id="hunt-title">Raad het monster</h2>
+                </div>
+                <div class="round-pill"><span class="round-dot" aria-hidden="true"></span><span id="round-label">RONDE 1</span></div>
+              </div>
+
+              <div class="monster-stage">
+                <div class="stage-label"><span class="eye-icon" aria-hidden="true">◉</span> WIE BEN IK?</div>
+                <div class="stage-decoration decoration-left" aria-hidden="true">✧</div>
+                <div class="stage-decoration decoration-right" aria-hidden="true">✦</div>
+                <img id="monster-image" class="monster-image silhouette" src="assets/monsters/bubbels.svg" alt="Een donker silhouet van een verstopt monster">
+                <div class="stage-caption" id="stage-caption">Kijk goed naar de vorm...</div>
+              </div>
+
+              <div class="question-row">
+                <h3 id="question-title">Welk monster zie je?</h3>
+                <span class="question-hint"><span aria-hidden="true">👀</span> Kies jouw antwoord!</span>
+              </div>
+              <div class="answer-grid" id="answer-options" aria-labelledby="question-title"></div>
+              <div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div>
+              <button id="next-button" class="next-button" type="button" hidden>Volgende monster <span aria-hidden="true">→</span></button>
+            </article>
+
+            <aside class="learn-card">
+              <span class="learn-icon" aria-hidden="true">✿</span>
+              <div>
+                <p class="learn-title">Slimme speurder-tip</p>
+                <p>Let op de oren, staart en pootjes. Die verklappen vaak wie zich verstopt!</p>
+              </div>
+              <span class="learn-doodle" aria-hidden="true">✧</span>
+            </aside>
+          </div>
+
+          <aside class="dex-card" aria-labelledby="dex-title">
+            <div class="dex-heading">
+              <div>
+                <p class="eyebrow card-eyebrow">JOUW VERZAMELING</p>
+                <h2 id="dex-title">Monsterdex</h2>
+              </div>
+              <div class="dex-count"><span id="found-count">0</span><span class="count-divider">/</span><span id="total-count">5</span></div>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Monsterdex compleet" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+              <span id="progress-fill"></span>
+            </div>
+            <p class="dex-subtitle" id="dex-subtitle">Nog 5 monsters te ontdekken!</p>
+            <p id="storage-notice" class="storage-notice" role="status" hidden>Voortgang kan niet worden bewaard in deze browser.</p>
+            <div class="dex-grid" id="dex-grid"></div>
+            <div class="dex-footer"><span class="dex-footer-star" aria-hidden="true">✦</span> Elk monster heeft iets bijzonders!</div>
+          </aside>
+        </section>
+
+        <footer class="page-footer">
+          <span>Gemaakt voor nieuwsgierige ontdekkers</span>
+          <span class="footer-heart" aria-hidden="true">♥</span>
+          <span>Jouw voortgang blijft op dit apparaat</span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
